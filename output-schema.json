@@ -1,0 +1,49 @@
+{
+  "course": {
+    "title": "string",
+    "description": "string",
+    "durationDays": "number",
+    "status": "draft"
+  },
+  "modules": [
+    {
+      "title": "string",
+      "description": "string",
+      "sortOrder": "number",
+      "tier": "free | premium",
+      "lessons": [
+        {
+          "title": "string",
+          "contentBody": "markdown text (200-400 words)",
+          "durationMins": "number",
+          "sortOrder": "number",
+          "tasks": [
+            {
+              "title": "string",
+              "description": "string",
+              "category": "Reading | Coding | Practice",
+              "xp": "number"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "string",
+        "passingScore": "number",
+        "questions": [
+          {
+            "questionText": "string",
+            "options": [
+              "string",
+              "string",
+              "string",
+              "string"
+            ],
+            "correctIndex": "number",
+            "explanation": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

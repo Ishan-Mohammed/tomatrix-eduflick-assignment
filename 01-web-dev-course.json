@@ -1,0 +1,166 @@
+{
+  "course": {
+    "title": "Web Development for Beginners",
+    "description": "Learn the fundamentals of web development including HTML, CSS, and JavaScript.",
+    "durationDays": 21,
+    "status": "draft"
+  },
+  "modules": [
+    {
+      "title": "HTML and CSS Foundations",
+      "description": "Learn the basics of HTML and CSS for creating and styling web pages.",
+      "sortOrder": 1,
+      "tier": "free",
+      "lessons": [
+        {
+          "title": "Introduction to HTML",
+          "contentBody": "# Introduction to HTML\n\nHTML stands for HyperText Markup Language. It is the standard language used to create web pages. HTML consists of elements represented by tags such as <html>, <head>, and <body>.\n\nHTML provides the structure of a webpage by defining headings, paragraphs, images, links, tables, and forms.\n\nUnderstanding HTML is the first step in becoming a web developer.",
+          "durationMins": 30,
+          "sortOrder": 1,
+          "tasks": [
+            {
+              "title": "Learn HTML Tags",
+              "description": "Read about commonly used HTML tags.",
+              "category": "Reading",
+              "xp": 20
+            }
+          ]
+        },
+        {
+          "title": "Styling Web Pages with CSS",
+          "contentBody": "# CSS Basics\n\nCSS stands for Cascading Style Sheets. It is used to style HTML elements by changing colors, fonts, spacing, and layouts.\n\nCSS helps make websites attractive and responsive.",
+          "durationMins": 30,
+          "sortOrder": 2,
+          "tasks": [
+            {
+              "title": "Practice CSS Styling",
+              "description": "Create a webpage and apply basic CSS styles.",
+              "category": "Practice",
+              "xp": 25
+            }
+          ]
+        },
+        {
+          "title": "Responsive Web Design",
+          "contentBody": "# Responsive Design\n\nResponsive web design ensures that web pages look good on all devices including desktops, tablets, and smartphones.\n\nCSS Flexbox and Media Queries are commonly used techniques.",
+          "durationMins": 35,
+          "sortOrder": 3,
+          "tasks": [
+            {
+              "title": "Build Responsive Layout",
+              "description": "Create a responsive webpage using Flexbox.",
+              "category": "Coding",
+              "xp": 30
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "HTML and CSS Quiz",
+        "passingScore": 70,
+        "questions": [
+          {
+            "questionText": "What does HTML stand for?",
+            "options": [
+              "HyperText Markup Language",
+              "HighText Machine Language",
+              "Hyper Transfer Markup Link",
+              "Home Tool Markup Language"
+            ],
+            "correctIndex": 0,
+            "explanation": "HTML stands for HyperText Markup Language."
+          },
+          {
+            "questionText": "Which CSS property changes text color?",
+            "options": [
+              "font-style",
+              "text-color",
+              "color",
+              "background-color"
+            ],
+            "correctIndex": 2,
+            "explanation": "The color property changes the text color."
+          }
+        ]
+      }
+    },
+    {
+      "title": "JavaScript Essentials",
+      "description": "Learn the fundamentals of JavaScript programming.",
+      "sortOrder": 2,
+      "tier": "free",
+      "lessons": [
+        {
+          "title": "Introduction to JavaScript",
+          "contentBody": "# Introduction to JavaScript\n\nJavaScript is a programming language used to make web pages interactive.\n\nIt enables features like animations, form validation, and dynamic content updates.",
+          "durationMins": 30,
+          "sortOrder": 1,
+          "tasks": [
+            {
+              "title": "Write Your First Script",
+              "description": "Create a simple JavaScript alert.",
+              "category": "Coding",
+              "xp": 20
+            }
+          ]
+        },
+        {
+          "title": "DOM Manipulation",
+          "contentBody": "# DOM Manipulation\n\nThe Document Object Model (DOM) represents HTML elements as objects.\n\nJavaScript can access and modify these elements dynamically.",
+          "durationMins": 35,
+          "sortOrder": 2,
+          "tasks": [
+            {
+              "title": "Modify HTML Elements",
+              "description": "Use JavaScript to change text on a webpage.",
+              "category": "Practice",
+              "xp": 25
+            }
+          ]
+        },
+        {
+          "title": "Form Validation",
+          "contentBody": "# Form Validation\n\nForm validation ensures that user input is correct before submitting data.\n\nJavaScript can validate fields such as email addresses and passwords.",
+          "durationMins": 30,
+          "sortOrder": 3,
+          "tasks": [
+            {
+              "title": "Validate a Form",
+              "description": "Create a login form with validation checks.",
+              "category": "Coding",
+              "xp": 30
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "JavaScript Basics Quiz",
+        "passingScore": 70,
+        "questions": [
+          {
+            "questionText": "Which keyword declares a block-scoped variable?",
+            "options": [
+              "var",
+              "let",
+              "define",
+              "create"
+            ],
+            "correctIndex": 1,
+            "explanation": "The let keyword creates a block-scoped variable."
+          },
+          {
+            "questionText": "Which method selects an element by ID?",
+            "options": [
+              "getElementById()",
+              "queryElement()",
+              "findElement()",
+              "getByID()"
+            ],
+            "correctIndex": 0,
+            "explanation": "getElementById() is used to select an element using its ID."
+          }
+        ]
+      }
+    }
+  ]
+}

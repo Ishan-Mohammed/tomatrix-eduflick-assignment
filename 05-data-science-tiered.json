@@ -1,0 +1,155 @@
+{
+  "course": {
+    "title": "Data Science Essentials",
+    "description": "Learn the foundations of data science, statistics, and machine learning.",
+    "durationDays": 30,
+    "status": "draft"
+  },
+  "modules": [
+    {
+      "title": "Introduction to Data Science",
+      "description": "Understand the fundamentals of data science and its applications.",
+      "sortOrder": 1,
+      "tier": "free",
+      "lessons": [
+        {
+          "title": "What is Data Science?",
+          "contentBody": "# What is Data Science?\n\nData Science is an interdisciplinary field that uses statistics, programming, and domain knowledge to extract insights from data.",
+          "durationMins": 30,
+          "sortOrder": 1,
+          "tasks": [
+            {
+              "title": "Read About Data Science",
+              "description": "Research the applications of data science in industry.",
+              "category": "Reading",
+              "xp": 20
+            }
+          ]
+        },
+        {
+          "title": "Python for Data Science",
+          "contentBody": "# Python for Data Science\n\nPython is widely used in data science because of libraries such as NumPy, Pandas, and Matplotlib.",
+          "durationMins": 35,
+          "sortOrder": 2,
+          "tasks": [
+            {
+              "title": "Install Python Libraries",
+              "description": "Install NumPy and Pandas using pip.",
+              "category": "Coding",
+              "xp": 25
+            }
+          ]
+        },
+        {
+          "title": "Data Collection Basics",
+          "contentBody": "# Data Collection Basics\n\nData collection involves gathering information from databases, surveys, APIs, and sensors.",
+          "durationMins": 30,
+          "sortOrder": 3,
+          "tasks": [
+            {
+              "title": "Explore Data Sources",
+              "description": "Identify three real-world data sources.",
+              "category": "Practice",
+              "xp": 20
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Introduction to Data Science Quiz",
+        "passingScore": 70,
+        "questions": [
+          {
+            "questionText": "Which language is commonly used in Data Science?",
+            "options": [
+              "Python",
+              "HTML",
+              "CSS",
+              "PHP"
+            ],
+            "correctIndex": 0,
+            "explanation": "Python is the most widely used language in Data Science."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Statistics for Data Science",
+      "description": "Learn essential statistical concepts for analyzing data.",
+      "sortOrder": 2,
+      "tier": "premium",
+      "lessons": [
+        {
+          "title": "Descriptive Statistics",
+          "contentBody": "# Descriptive Statistics\n\nDescriptive statistics summarize and describe the features of a dataset.",
+          "durationMins": 30,
+          "sortOrder": 1,
+          "tasks": [
+            {
+              "title": "Calculate Mean and Median",
+              "description": "Compute the mean and median for a sample dataset.",
+              "category": "Practice",
+              "xp": 20
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Statistics Quiz",
+        "passingScore": 70,
+        "questions": [
+          {
+            "questionText": "Which measure represents the average value?",
+            "options": [
+              "Mean",
+              "Mode",
+              "Range",
+              "Variance"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mean represents the average value."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Machine Learning Basics",
+      "description": "Learn the basic concepts of machine learning.",
+      "sortOrder": 3,
+      "tier": "premium",
+      "lessons": [
+        {
+          "title": "Introduction to Machine Learning",
+          "contentBody": "# Introduction to Machine Learning\n\nMachine learning enables systems to learn from data and make predictions without explicit programming.",
+          "durationMins": 35,
+          "sortOrder": 1,
+          "tasks": [
+            {
+              "title": "Explore ML Applications",
+              "description": "List five real-world applications of machine learning.",
+              "category": "Reading",
+              "xp": 25
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Machine Learning Quiz",
+        "passingScore": 70,
+        "questions": [
+          {
+            "questionText": "What is Machine Learning primarily based on?",
+            "options": [
+              "Learning from data",
+              "Hard-coded rules",
+              "Manual calculations",
+              "Web design"
+            ],
+            "correctIndex": 0,
+            "explanation": "Machine learning systems learn patterns from data."
+          }
+        ]
+      }
+    }
+  ]
+}

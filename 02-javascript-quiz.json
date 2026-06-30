@@ -1,0 +1,62 @@
+{
+  "title": "JavaScript Fundamentals Quiz",
+  "passingScore": 70,
+  "status": "draft",
+  "questions": [
+    {
+      "questionText": "What keyword is used to declare a block-scoped variable in JavaScript?",
+      "options": [
+        "var",
+        "let",
+        "define",
+        "create"
+      ],
+      "correctIndex": 1,
+      "explanation": "The let keyword creates a block-scoped variable."
+    },
+    {
+      "questionText": "Which method selects an HTML element by ID?",
+      "options": [
+        "getElementById()",
+        "queryElement()",
+        "findElement()",
+        "getByID()"
+      ],
+      "correctIndex": 0,
+      "explanation": "getElementById() is used to select an element by ID."
+    },
+    {
+      "questionText": "Which symbol is used for single-line comments in JavaScript?",
+      "options": [
+        "//",
+        "<!-- -->",
+        "##",
+        "**"
+      ],
+      "correctIndex": 0,
+      "explanation": "Double forward slashes are used for single-line comments."
+    },
+    {
+      "questionText": "Which data type stores true or false values?",
+      "options": [
+        "Number",
+        "String",
+        "Boolean",
+        "Object"
+      ],
+      "correctIndex": 2,
+      "explanation": "Boolean values represent true or false."
+    },
+    {
+      "questionText": "Which function displays an alert box?",
+      "options": [
+        "prompt()",
+        "confirm()",
+        "alert()",
+        "popup()"
+      ],
+      "correctIndex": 2,
+      "explanation": "alert() displays a popup alert box."
+    }
+  ]
+}

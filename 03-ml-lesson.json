@@ -1,0 +1,20 @@
+{
+  "title": "Introduction to Machine Learning",
+  "status": "draft",
+  "durationMins": 45,
+  "contentBody": "# Introduction to Machine Learning\n\nMachine Learning is a branch of Artificial Intelligence that enables computers to learn from data and make predictions without explicit programming. Instead of following fixed rules, machine learning systems identify patterns in historical data and use them to make decisions.\n\n## Types of Machine Learning\n\n### Supervised Learning\nSupervised learning uses labeled data to train models. Examples include spam detection and house price prediction.\n\n### Unsupervised Learning\nUnsupervised learning works with unlabeled data and discovers hidden patterns. Clustering is a common technique.\n\n### Reinforcement Learning\nReinforcement learning allows agents to learn through rewards and penalties while interacting with an environment.\n\n## Applications\nMachine learning is used in recommendation systems, fraud detection, image recognition, healthcare, and self-driving cars.\n\nAs data continues to grow, machine learning has become one of the most important technologies in modern computing.",
+  "tasks": [
+    {
+      "title": "Study Supervised Learning",
+      "description": "Read about supervised learning and summarize your findings.",
+      "category": "Reading",
+      "xp": 20
+    },
+    {
+      "title": "Compare Learning Methods",
+      "description": "Compare supervised and unsupervised learning techniques.",
+      "category": "Reading",
+      "xp": 25
+    }
+  ]
+}
